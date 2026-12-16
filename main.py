@@ -1,4 +1,4 @@
 from utils import add
 
 
-print('finished!')
+print(add(3, 4))
