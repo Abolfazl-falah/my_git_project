@@ -1,11 +1,23 @@
 def add(a, b):
+    '''
+    This function add two numbers.
+    '''
     return a + b
 
 def sub(a, b):
-    return a -b 
+    '''
+     This function subtracts two numbers.
+    '''
+    return a - b 
 
 def mul(a, b):
+    '''
+    This function multiplies two numbers. 
+    '''
     return a * b
 
 def div(a, b):
+    '''
+    This function divides two numbers. 
+    '''
     return a / b
