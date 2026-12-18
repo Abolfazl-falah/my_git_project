@@ -2,10 +2,7 @@ from utils import add
 
 
 def main():
-    a = 10
-    b = 20
-    c = add(a, b)
-    print(c)
+    return 'Abolfazl Falahatkar'
 
 print('Thanks for status this my project.')
 print('God by!')
