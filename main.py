@@ -1,6 +1,8 @@
 from utils import add
 
 
+print('Hello, World!')
+
 def main():
     a = 10
     b = 20
