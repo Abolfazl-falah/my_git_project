@@ -1,6 +1,8 @@
 from utils import add
 
 
+print('Hello, World!')
+
 def main():
     return 'Abolfazl Falahatkar'
 
